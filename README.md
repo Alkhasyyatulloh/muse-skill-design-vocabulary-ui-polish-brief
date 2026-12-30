@@ -1,4 +1,6 @@
 # Design Vocabulary UI Polish Brief Skill for Muse AI
+![Animated demo](demo.gif)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 A design vocabulary UI polish brief skill for Muse AI that builds a shared design vocabulary so an agent polishes UI with precise, consistent terms.
 
